@@ -8,6 +8,7 @@
 
 🎓 **M.S. Computer Science (AI)**, Westcliff University, expected Dec 2027  
 🎓 **M.Sc. Financial Technology (Merit)**, UWE Bristol  
+🎓 **B.S. Accountancy (First-Class Honors)**, Siam University
 📍 San Jose, CA
 
 🔭 **What I work on:** reconciliation and exception checks, process mapping, dashboards, and risk models that explain their scores.
